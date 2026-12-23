@@ -1,0 +1,134 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    padding: 150px;
+}
+
+.cube {
+    width: 300px;
+    height: 300px;
+    position: relative;
+    transform-style: preserve-3d;
+
+    transition: transform 8s ease;
+
+}
+
+.front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    transform: translateZ(-150px);
+}
+
+.back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: blue;
+    transform: rotate(180deg) translateZ(150px); 
+}
+
+.top {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: green;
+    transform: rotateX(90deg) translateZ(-150px);
+}
+
+.bottom {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: cyan;
+    transform: rotateX(90deg) translateZ(150px);
+}
+
+.left {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: darkorange;
+    transform: rotateY(90deg) translateZ(-150px);
+}
+
+.right {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(210, 231, 14);
+    transform: rotateY(90deg) translateZ(150px);    
+}
+
+.dot {
+    transform: translate(-50%, -50%);
+}
+
+.dot:nth-child(1) {
+    background-color: black;
+    position: absolute;    
+    left: 50%;
+    top: 50%;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;    
+}
+
+.dot:nth-child(2) {
+    background-color: black;
+    position: absolute;    
+    left: 120px;
+    top: 140px;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;    
+}
+
+.dot:nth-child(3) {
+    background-color: black;
+    position: absolute;    
+    left: 160px;
+    top: 140px;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;    
+}
+
+.dot:nth-child(4) {
+    background-color: black;
+    position: absolute;    
+    left: 80px;
+    top: 180px;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;    
+}
+
+.dot:nth-child(5) {
+    background-color: black;
+    position: absolute;    
+    left: 120px;
+    top: 180px;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;    
+}
+
+.dot:nth-child(6) {
+    background-color: black;
+    position: absolute;    
+    left: 160px;
+    top: 180px;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;    
+}
+
+.cube:hover {
+    transform: rotateX(360deg) rotateY(720deg) perspective(10px);    
+}

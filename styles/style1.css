@@ -1,0 +1,143 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.galery img {
+    width: 300px;
+    height: 200px;
+    padding: 15px;
+    border: 1px solid black;
+}
+
+@keyframes animImg1 {
+    0% {
+        filter: brightness(100%);
+    }
+    10% {
+        filter: brightness(150%);
+    }
+    20% {
+        filter: brightness(50%);
+    }
+    30% {
+        filter: contrast(200%);
+    }
+    40% {
+        filter: contrast(30%);
+    }
+    50% {
+        filter: saturate(300%);
+    }
+    60% {
+        filter: saturate(0%);
+    }
+    70% {
+        filter: blur(5px);
+    }    
+    100% {
+           filter: blur(20px);
+    }
+}
+
+@keyframes animImg2 {
+    0% {
+        filter: sepia(100%);
+    }
+    20% {
+        filter: sepia(80%);
+    }
+    40% {
+        filter: invert(100%);
+    }
+    60% {
+        filter: invert(50%);
+    }
+    80% {
+        filter: grayscale(100%);
+    }
+    100% {
+        filter: grayscale(20%);
+    }
+}
+
+@keyframes animImg3 {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+    25% {
+        filter: hue-rotate(90deg);
+    }
+    50% {
+        filter: hue-rotate(180deg);
+    }
+    75% {
+        filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.5));
+    }
+    100% {
+         filter: drop-shadow(0 0 10px #ff00cc);
+    }
+}
+
+@keyframes animImg6 {
+    0% {
+        filter: grayscale(100%);
+        transform: scale(100%);
+    }
+    20% {
+        filter: grayscale(80%);
+    }
+    40% {
+        filter: grayscale(60%);
+    }
+    60% {
+        filter: grayscale(40%);
+    }
+    80% {
+        filter: grayscale(20%);
+    }
+    100% {
+        transform: scale(150%);
+        filter: grayscale(0%);
+    }
+}
+
+main {
+    padding: 15px;
+}
+
+.task1 {
+    animation: animImg1 10s infinite;
+}
+
+.task2 {
+    animation: animImg2 10s infinite;
+}
+
+.task3 {
+    animation: animImg3 10s infinite;
+}
+
+.task4 {
+    filter: sepia(80%) contrast(120%) brightness(95%) blur(2px);
+}
+
+.task5 span {
+    text-shadow: 2px 2px lightgray; 
+    filter: blur(1px) contrast(80%);
+}
+
+.task5 img {
+    filter: drop-shadow(0px 0px 10px rgba(0, 0, 0, 0.5));
+}
+
+.task6 {
+    filter: grayscale(100%);
+    box-shadow: none;
+    transition: box-shadow 8s ease;
+}
+
+.task6:hover {
+    animation: animImg6 8s infinite;
+    box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.6);
+}
